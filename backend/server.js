@@ -7,6 +7,9 @@ app.post("/login",(req,res)=>{
     res.send("Login Done")
 })
 
+app.post("/register",(req,res)=>{
+    res.send("Register Done")
+})
 
 
 
